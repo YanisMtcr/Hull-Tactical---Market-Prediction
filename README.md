@@ -39,8 +39,8 @@ The thresholds are compared on the same 450 days, so these numbers are optimisti
 ## Run it
 
 ```bash
-git clone https://github.com/YanisMtcr/Hull-Tactical-Market-Prediction.git
-cd Hull-Tactical-Market-Prediction
+git clone https://github.com/YanisMtcr/MarketPrediction.git
+cd MarketPrediction
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
